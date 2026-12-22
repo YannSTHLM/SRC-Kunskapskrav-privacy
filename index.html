@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Integritetspolicy – SRC Kunskapskrav</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0b1622;
+      --surface: #16242f;
+      --text: #eceff1;
+      --muted: #b0bec5;
+      --accent: #80cbc4;
+      --link: #4dd0c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 17px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(800px, calc(100% - 32px)); margin: 48px auto; }
+    header { margin-bottom: 28px; }
+    h1 { color: var(--accent); font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+    h2 { color: var(--accent); font-size: 1.3rem; margin-top: 0; }
+    p { margin: 0; }
+    .meta, .summary { color: var(--muted); }
+    .summary { color: var(--text); font-size: 1.15rem; margin-top: 20px; }
+    section {
+      background: var(--surface);
+      border: 1px solid #2b3d4c;
+      border-radius: 16px;
+      padding: 22px;
+      margin: 16px 0;
+    }
+    a { color: var(--link); }
+    a:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
+    code { color: var(--accent); }
+    footer { color: var(--muted); font-size: 0.9rem; margin-top: 28px; }
+    @media (max-width: 600px) {
+      main { margin: 28px auto; }
+      section { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Integritetspolicy för SRC Kunskapskrav</h1>
+      <p class="meta">Senast uppdaterad: 22 december 2026<br>Ansvarig utgivare: SRC Kunskapskrav</p>
+      <p class="summary">Kort sagt: appen samlar inte in eller delar dina personuppgifter. Dina framsteg sparas lokalt på enheten.</p>
+    </header>
+
+    <section>
+      <h2>Uppgifter som används i appen</h2>
+      <p>Appen sparar dina quizresultat, repetitionsplanering och manuella omdömen i en lokal Room-databas på din enhet. Studiematerialet finns inbyggt i appen och inget konto krävs.</p>
+    </section>
+    <section>
+      <h2>Insamling och delning</h2>
+      <p>SRC Kunskapskrav samlar inte in, säljer eller delar personuppgifter med utvecklaren eller tredje part. Appen har ingen analys, annonsering eller spårning och skickar inte dina studieuppgifter till någon server.</p>
+    </section>
+    <section>
+      <h2>Nätverk och behörigheter</h2>
+      <p>Appen fungerar offline och har ingen <code>INTERNET</code>-behörighet. Den begär inte åtkomst till kontakter, plats, kamera, mikrofon eller telefon.</p>
+    </section>
+    <section>
+      <h2>Android-säkerhetskopiering</h2>
+      <p>Om du har aktiverat säkerhetskopiering i Android kan operativsystemet inkludera appens lokala databas i din enhets säkerhetskopia eller vid överföring till en ny enhet. Detta styrs av dina systeminställningar och omfattas av Googles integritetspolicy.</p>
+    </section>
+    <section>
+      <h2>Lagring, radering och dina val</h2>
+      <p>Dina uppgifter finns lokalt tills du rensar appens data eller avinstallerar appen. Du kan rensa dem via Android-inställningarna för appen. Eftersom utvecklaren inte har någon server eller databas med dina uppgifter finns inga utvecklarhållna uppgifter att begära ut eller radera. Eventuella systembackupar hanterar du via ditt Google-konto.</p>
+    </section>
+    <section>
+      <h2>Barns integritet</h2>
+      <p>Appen riktar sig inte till barn under 13 år och samlar inte medvetet in personuppgifter från barn.</p>
+    </section>
+    <section>
+      <h2>Ändringar och kontakt</h2>
+      <p>Ändringar av denna policy publiceras i appen och på <a href="https://yannsthlm.github.io/SRC-Kunskapskrav-privacy/" rel="noopener noreferrer">policywebbplatsen</a>. Ansvarig utgivare är SRC Kunskapskrav. Integritetsfrågor kan skickas direkt via <a href="https://github.com/YannSTHLM/SRC-Kunskapskrav-privacy/issues" rel="noopener noreferrer">GitHub Issues</a>.</p>
+    </section>
+
+    <footer>SRC Kunskapskrav · Paketnamn: com.src.kunskapskrav</footer>
+  </main>
+</body>
+</html>
